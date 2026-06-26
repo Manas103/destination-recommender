@@ -1,0 +1,10 @@
+data/ratings.csv
+data/destinations.csv
+data/user_archetypes.csv
+models/*.pt
+models/*.pkl
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
